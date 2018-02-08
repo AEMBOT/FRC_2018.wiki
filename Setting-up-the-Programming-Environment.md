@@ -7,3 +7,5 @@ Install [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows), us
 ### Step 1
 Follow this [plugin's](https://plugins.jetbrains.com/plugin/9405-frc) wiki which is found [here](https://gitlab.com/FRC3838/frc-plugin-temp-wiki/wikis/home) but it may move.  This wiki is well written and provides examples for generating code, using with an existing project, building, etc.  So far 0.7 is the only known version to work, no others have been tested on the team, so that is the safest option.
 
+### Notes
+In IntelliJ, after cloning a repository, right click the src folder and mark it as source.  It should turn blue.
