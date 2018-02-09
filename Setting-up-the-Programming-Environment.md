@@ -11,4 +11,4 @@ Follow this [plugin's](https://plugins.jetbrains.com/plugin/9405-frc) wiki which
 You will have to add a jdk to your project.  This step is necessary because install paths are different computer to computer.  On the bottom right, a green bubble should appear prompting you to attach libraries.  This is for the wpilib and is part of the FRC plugin.
 
 ### Notes
-In IntelliJ, after cloning a repository, right click the src folder and mark it as source.  It should turn blue.
+The .idea folder contains the iml file which lets IntelliJ know how to setup the project.  This is possibly also the file responsible for automatically setting up source.
