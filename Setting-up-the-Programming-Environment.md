@@ -10,5 +10,8 @@ Follow this [plugin's](https://plugins.jetbrains.com/plugin/9405-frc) wiki which
 ### Step 2
 You will have to add a jdk to your project.  This step is necessary because install paths are different computer to computer.  On the bottom right, a green bubble should appear prompting you to attach libraries.  This is for the wpilib and is part of the FRC plugin.
 
+### Step 3
+Since the navX is used on the robot, the navX library will need to be installed.  6443's guide can be found [here](https://github.com/LibertyRobotics/FRC_2018/wiki/navX-MXP-Library-Installation) and the official website can be found [here](https://www.pdocs.kauailabs.com/navx-mxp/).
+
 ### Notes
 The .idea folder contains the iml file which lets IntelliJ know how to setup the project.  This is possibly also the file responsible for automatically setting up source.
